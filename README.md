@@ -9,6 +9,8 @@ can be switched with rotary switch from manual (button) to 4 Hz. To avoid buying
 coin cells, I added a Lithium battery charger with an USB-C port: charge power
 can be set with a DIP switch.
 
+![Board v1.1.0](img/board-v1.1.0.jpg)
+
 ## Hardware
 
 Power:
@@ -17,6 +19,9 @@ Power:
 - Power switch to completely cut the power supply
 - Polarity check
 - LED are powered with 3.3V (LDO) or 5V (Boost regulator) from battery
+
+Note: Depending of the battery you bought, you can switch the orientation of the
+connector to match with connector polarity of the battery.
 
 Frequencies (improve battery consumption):
 
@@ -76,7 +81,8 @@ solder). To reduce the cost for small batch I propose two assembly configuration
 
 - Full: All managed by JLCPCB
 - Partial: Basic parts and few extended parts are assembled per JLCPCB, and
-  remaining parts can be buy on LCSC and soldered manually.
+  remaining parts can be buy on LCSC and soldered manually. Caution: do not forget
+  to take into account custom fees depending of your country.
 
 Files:
 
@@ -97,4 +103,5 @@ Verify "pick & place" orientations and positions on the web viewer
 
 ## Mechanical
 
-3D printed parts will be provided in this repository: casing, switches, light guides.
+Mechanical parts are designed with Onshape platform:
+[Busy Board](https://cad.onshape.com/documents/4bebf551e7c9856f660f0217/w/9f7780a03556069ed0d96ea6/e/af1ba3ff84993d90901075cf)
