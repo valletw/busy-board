@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Busy Board")
-		(date "2026-09-25")
-		(rev "1.1.0")
+		(date "2026-12-12")
+		(rev "1.1.1")
 	)
 	(lib_symbols
 		(symbol "Battery_Management:TP4056-42-ESOP8"

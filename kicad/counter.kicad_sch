@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Busy Board")
-		(date "2026-09-25")
-		(rev "1.1.0")
+		(date "2026-12-12")
+		(rev "1.1.1")
 	)
 	(lib_symbols
 		(symbol "4xxx:4028"
@@ -2709,6 +2709,26 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 171.45) (xy 101.6 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b577333-cd03-4625-bf82-f1a59137c537")
+	)
+	(wire
+		(pts
+			(xy 88.9 186.69) (xy 88.9 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24b7a2a9-9a0c-4de5-a6e6-257dd7241652")
+	)
+	(wire
+		(pts
 			(xy 165.1 36.83) (xy 168.91 36.83)
 		)
 		(stroke
@@ -2806,6 +2826,16 @@
 			(type default)
 		)
 		(uuid "349571e1-c1f9-4a05-b82b-796fe8cee5cb")
+	)
+	(wire
+		(pts
+			(xy 76.2 176.53) (xy 76.2 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "357454e7-6da6-49a4-bf36-52e6e9937489")
 	)
 	(wire
 		(pts
@@ -2936,6 +2966,16 @@
 			(type default)
 		)
 		(uuid "55ca742b-258d-481f-92e9-2be78c85498c")
+	)
+	(wire
+		(pts
+			(xy 88.9 173.99) (xy 88.9 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57349fb0-ceb6-4d4a-8141-e8f90c465987")
 	)
 	(wire
 		(pts
@@ -3089,7 +3129,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 180.34) (xy 76.2 180.34)
+			(xy 48.26 176.53) (xy 76.2 176.53)
 		)
 		(stroke
 			(width 0)
@@ -3186,6 +3226,16 @@
 			(type default)
 		)
 		(uuid "89000890-902a-4917-9877-7e20cfcea877")
+	)
+	(wire
+		(pts
+			(xy 101.6 186.69) (xy 101.6 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89dead18-475d-408c-8bb7-74d934a0636b")
 	)
 	(wire
 		(pts
@@ -3699,7 +3749,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 177.8) (xy 76.2 177.8)
+			(xy 48.26 173.99) (xy 88.9 173.99)
 		)
 		(stroke
 			(width 0)
@@ -3719,7 +3769,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 177.8) (xy 38.1 177.8)
+			(xy 30.48 173.99) (xy 38.1 173.99)
 		)
 		(stroke
 			(width 0)
@@ -3746,6 +3796,16 @@
 			(type default)
 		)
 		(uuid "dc22825e-6fe0-474f-baaf-a3d02f4a348f")
+	)
+	(wire
+		(pts
+			(xy 76.2 186.69) (xy 76.2 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1af854b-507a-4bbd-b971-64b18825e29f")
 	)
 	(wire
 		(pts
@@ -3779,7 +3839,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 175.26) (xy 76.2 175.26)
+			(xy 48.26 171.45) (xy 101.6 171.45)
 		)
 		(stroke
 			(width 0)
@@ -3938,7 +3998,7 @@
 		(uuid "045c73e5-712a-475b-98fd-2302014e3aa0")
 	)
 	(label "PWM_LED_BAR"
-		(at 76.2 177.8 180)
+		(at 76.2 173.99 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4178,7 +4238,7 @@
 		(uuid "b757ef6b-ca21-49f3-bba2-28938d0abeff")
 	)
 	(label "PWM_LED_SEG"
-		(at 76.2 180.34 180)
+		(at 76.2 176.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4328,7 +4388,7 @@
 		(uuid "f9c0256c-0be6-4787-9504-3b82c003febc")
 	)
 	(label "PWM_LED_COUNTER"
-		(at 76.2 175.26 180)
+		(at 76.2 171.45 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4350,7 +4410,7 @@
 	)
 	(hierarchical_label "PWM"
 		(shape input)
-		(at 30.48 177.8 180)
+		(at 30.48 173.99 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4369,6 +4429,136 @@
 			(justify left)
 		)
 		(uuid "fb3516c9-2fcd-4d5d-a140-73984343a962")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 76.2 182.88 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "02e20cd1-e236-4bda-9684-b9c90450ff99")
+		(property "Reference" "R424"
+			(at 71.882 181.864 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 71.755 184.277 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 77.978 182.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706381320323072"
+			(at 76.2 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 76.2 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part #" "C25803"
+			(at 76.2 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 76.2 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFR Part #" "0603WAF1003T5E"
+			(at 76.2 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 76.2 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" ""
+			(at 76.2 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Params" ""
+			(at 76.2 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 76.2 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "8c81fd43-9e33-4708-8986-d4b6979ec49f")
+		)
+		(pin "1"
+			(uuid "5774d2ff-0b58-4d0f-acca-1289862b5953")
+		)
+		(instances
+			(project "busy-board"
+				(path "/0502a6a9-5fe6-43a5-b6f7-3b5176fd87b6/08933428-202d-4e44-b1e5-bc563aabcc56"
+					(reference "R424")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -4570,7 +4760,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_SP3T")
-		(at 43.18 177.8 0)
+		(at 43.18 173.99 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4579,7 +4769,7 @@
 		(fields_autoplaced yes)
 		(uuid "0c47d00a-1a7d-4a6c-8925-946b26ed43df")
 		(property "Reference" "SW401"
-			(at 43.18 168.91 0)
+			(at 43.18 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4587,7 +4777,7 @@
 			)
 		)
 		(property "Value" "DISP_SELECT"
-			(at 43.18 171.45 0)
+			(at 43.18 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4595,7 +4785,7 @@
 			)
 		)
 		(property "Footprint" "footprints:SW-TH_SS-23D06-L5"
-			(at 27.305 173.355 0)
+			(at 27.305 169.545 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4604,7 +4794,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C609829.pdf"
-			(at 43.18 185.42 0)
+			(at 43.18 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4613,7 +4803,7 @@
 			)
 		)
 		(property "Description" "Switch, three position, single pole triple throw, 3 position switch, SP3T"
-			(at 43.18 177.8 0)
+			(at 43.18 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4622,7 +4812,7 @@
 			)
 		)
 		(property "LCSC Part #" "C609829"
-			(at 43.18 177.8 0)
+			(at 43.18 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4631,7 +4821,7 @@
 			)
 		)
 		(property "Manufacturer" "XKB Connection"
-			(at 43.18 177.8 0)
+			(at 43.18 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4640,7 +4830,7 @@
 			)
 		)
 		(property "MFR Part #" "SS23D06L5"
-			(at 43.18 177.8 0)
+			(at 43.18 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4649,7 +4839,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 43.18 177.8 0)
+			(at 43.18 173.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5490,6 +5680,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 101.6 189.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "34c9f77f-dfea-404f-abaf-1e07e3f2fb9a")
+		(property "Reference" "#PWR0415"
+			(at 101.6 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 101.6 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 101.6 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "df320fe3-79f6-4167-b74d-6cffecc51dcc")
+		)
+		(instances
+			(project "busy-board"
+				(path "/0502a6a9-5fe6-43a5-b6f7-3b5176fd87b6/08933428-202d-4e44-b1e5-bc563aabcc56"
+					(reference "#PWR0415")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 119.38 118.11 180)
 		(unit 1)
@@ -5816,6 +6072,136 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 101.6 182.88 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3e657044-b7bb-4151-8fad-5b247d7275b5")
+		(property "Reference" "R426"
+			(at 97.282 181.864 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 97.155 184.277 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 103.378 182.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706381320323072"
+			(at 101.6 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 101.6 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part #" "C25803"
+			(at 101.6 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 101.6 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFR Part #" "0603WAF1003T5E"
+			(at 101.6 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 101.6 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" ""
+			(at 101.6 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Params" ""
+			(at 101.6 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 101.6 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "693a55c0-6228-42eb-826e-4a6615384e18")
+		)
+		(pin "1"
+			(uuid "31ba4d41-d14f-4b7d-8777-ee2d8fef4e1c")
+		)
+		(instances
+			(project "busy-board"
+				(path "/0502a6a9-5fe6-43a5-b6f7-3b5176fd87b6/08933428-202d-4e44-b1e5-bc563aabcc56"
+					(reference "R426")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 114.3 100.33 0)
 		(unit 1)
@@ -6024,6 +6410,72 @@
 			(project "busy-board"
 				(path "/0502a6a9-5fe6-43a5-b6f7-3b5176fd87b6/08933428-202d-4e44-b1e5-bc563aabcc56"
 					(reference "U401")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 88.9 189.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4b819553-d3db-4ec3-99c8-f8ba657a71c7")
+		(property "Reference" "#PWR0414"
+			(at 88.9 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 88.9 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 88.9 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "69da289b-2246-4aca-9a0a-35bc752c5e73")
+		)
+		(instances
+			(project "busy-board"
+				(path "/0502a6a9-5fe6-43a5-b6f7-3b5176fd87b6/08933428-202d-4e44-b1e5-bc563aabcc56"
+					(reference "#PWR0414")
 					(unit 1)
 				)
 			)
@@ -7727,6 +8179,136 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 88.9 182.88 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8c2cb136-2bc8-4557-94e1-0179b8698d77")
+		(property "Reference" "R425"
+			(at 84.582 181.864 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 84.455 184.277 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 90.678 182.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706381320323072"
+			(at 88.9 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 88.9 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part #" "C25803"
+			(at 88.9 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+			(at 88.9 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MFR Part #" "0603WAF1003T5E"
+			(at 88.9 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Library" ""
+			(at 88.9 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Name" ""
+			(at 88.9 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Params" ""
+			(at 88.9 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 88.9 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "6207ff5b-1b96-4a60-874f-d07505ba0e18")
+		)
+		(pin "1"
+			(uuid "6ec7e966-0864-44f4-a6c3-09c8d87e3804")
+		)
+		(instances
+			(project "busy-board"
+				(path "/0502a6a9-5fe6-43a5-b6f7-3b5176fd87b6/08933428-202d-4e44-b1e5-bc563aabcc56"
+					(reference "R425")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 172.72 124.46 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7850,6 +8432,72 @@
 			(project "busy-board"
 				(path "/0502a6a9-5fe6-43a5-b6f7-3b5176fd87b6/08933428-202d-4e44-b1e5-bc563aabcc56"
 					(reference "R421")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 76.2 189.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ae4d0dc9-152a-45c8-8180-fda3c26d8d6f")
+		(property "Reference" "#PWR0410"
+			(at 76.2 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 76.2 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 76.2 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d172c39f-8048-4c7c-8151-2650965319e5")
+		)
+		(instances
+			(project "busy-board"
+				(path "/0502a6a9-5fe6-43a5-b6f7-3b5176fd87b6/08933428-202d-4e44-b1e5-bc563aabcc56"
+					(reference "#PWR0410")
 					(unit 1)
 				)
 			)
