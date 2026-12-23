@@ -151,4 +151,7 @@ require 0.2 mm nozzle:
 - Display speed button, intermediate part
 - Locks for rocker and toggle buttons
 
+Print profiles can be found on MakerWorld here:
+[Print profiles](https://makerworld.com/fr/models/3894922-busy-board)
+
 Assembly steps will be detailed in the following documents: [Assembly Guide](ASSEMBLY.md).
